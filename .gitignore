@@ -1,0 +1,88 @@
+# Build and packaging output
+/build/
+/build-*/
+/package/
+/dist/
+/out/
+/debug/
+/release/
+
+# qmake / Qt generated files
+Makefile
+Makefile.*
+.qmake.stash
+*.pro.user
+*.pro.user.*
+*.pri.user
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+moc_predefs.h
+object_script.*
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.a
+*.la
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app/
+*.d
+*.gcda
+*.gcno
+*.gcov
+compile_commands.json
+
+# Deployment models and large binary assets
+*.rknn
+*.onnx
+*.engine
+*.weights
+*.pt
+*.pth
+*.tflite
+/model/
+/models/*
+!/models/README.md
+
+# Runtime output
+*.log
+*.pid
+*.core
+core
+core.*
+/logs/
+/tmp/
+/temp/
+/captures/
+/recordings/
+
+# Local configuration and environment files
+.env
+.env.*
+!.env.example
+/config/*.local.ini
+/config/app.local.ini
+
+# IDE and editor state
+.idea/
+.vscode/
+.vs/
+*.user
+*.user.*
+*.suo
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
